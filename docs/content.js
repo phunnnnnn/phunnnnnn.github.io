@@ -322,26 +322,26 @@ const projectData = [
     points: [
       { en: "Fights are simulated on the server and streamed to each player about 10 times a second; clients only draw them", th: "การต่อสู้คำนวณบนเซิร์ฟเวอร์และส่งให้ผู้เล่นประมาณ 10 ครั้งต่อวินาที ฝั่งผู้เล่นแค่วาดภาพ" },
       { en: "Real-time combat engine: abilities with wind-up, crowd control, items mid-fight", th: "เอนจินต่อสู้แบบทันที: สกิลมีจังหวะร่าย, ควบคุมฝูงชน (CC), ใส่ไอเทมระหว่างสู้ได้" },
-      { en: "Lobby + match servers, create/join rooms by code or Quick Play", th: "แยกเซิร์ฟเวอร์ห้องรอกับเซิร์ฟเวอร์สำหรับแข่ง สร้าง/เข้าห้องด้วยโค้ด หรือ Quick Play" },
-      { en: "111 Luau files (~29K lines), with 57 units, 25 traits and 44 items defined as data", th: "โค้ด Luau 111 ไฟล์ (~29,000 บรรทัด) ตัวละคร 57 ตัว คุณสมบัติร่วม 25 แบบ และไอเทม 44 ชิ้นกำหนดเป็นข้อมูล" },
+      { en: "Lobby + match servers, create/join rooms by code or Quick Play", th: "แยกเซิร์ฟเวอร์ lobby กับเซิร์ฟเวอร์สำหรับแข่ง สร้าง/เข้าห้องด้วยโค้ด หรือ Quick Play" },
+      { en: "111 Luau files (~29K lines), with 57 units, 25 traits and 44 items defined as data", th: "โค้ด Luau 111 ไฟล์ (~29,000 บรรทัด) ตัวละคร 57 ตัว trait 25 แบบ และไอเทม 44 ชิ้นกำหนดเป็นข้อมูล" },
     ],
     story: {
       about: { en: "A multiplayer auto-battler inspired by Teamfight Tactics. Buy units, place them on a hex board, build trait synergies and items, and watch your army fight monsters and other players in real time until one player is left.",
         th: "เกม auto-battler หลายผู้เล่น ได้แรงบันดาลใจจาก Teamfight Tactics ซื้อตัวละคร วางบนกระดานหกเหลี่ยม จัดทีมให้เสริมกันและประกอบไอเทม แล้วดูกองทัพของคุณสู้กับมอนสเตอร์และผู้เล่นคนอื่นแบบทันทีจนเหลือผู้รอดคนสุดท้าย", more: true },
       did: { en: "I designed how the game is built and made it: the fights on the server, the rounds and gold, and the lobby and rooms.",
-             th: "ผมออกแบบโครงสร้างของเกมและสร้างขึ้นมา ทั้งการต่อสู้ที่คำนวณบนเซิร์ฟเวอร์ รอบการเล่นและเงิน และห้องรอกับระบบห้อง", more: true },
+             th: "ผมออกแบบโครงสร้างของเกมและสร้างขึ้นมา ทั้งการต่อสู้ที่คำนวณบนเซิร์ฟเวอร์ รอบการเล่นและเงิน และ lobby กับระบบห้อง", more: true },
       learned: { en: "Networking details decide whether a fight looks right: a table with gaps lost its keys over the network and dead units started dancing, and a kill on the very last tick vanished along with its loot. I also learned to split huge files before they slow everything down.",
-        th: "รายละเอียดของการส่งข้อมูลผ่านเครือข่ายตัดสินว่าการต่อสู้จะดูถูกหรือไม่ ตารางที่มีช่องว่างเสียคีย์ระหว่างส่ง ทำให้ตัวที่ตายแล้วลุกขึ้นเต้น และการฆ่าในจังหวะสุดท้ายหายไปพร้อมของที่ตก ผมยังได้เรียนรู้ว่าต้องแยกไฟล์ที่ใหญ่เกินไปก่อนที่มันจะทำให้ทุกอย่างช้าลง", more: true,
+        th: "รายละเอียดของการส่งข้อมูลผ่านเครือข่ายตัดสินว่าการต่อสู้จะดูถูกหรือไม่ ตารางที่มีช่องว่างเสียคีย์ระหว่างส่ง ทำให้ตัวที่ตายแล้วลุกขึ้นเต้น และการฆ่าในจังหวะสุดท้ายหายไปพร้อม loot ผมยังได้เรียนรู้ว่าต้องแยกไฟล์ที่ใหญ่เกินไปก่อนที่มันจะทำให้ทุกอย่างช้าลง", more: true,
         tools: [
           { name: "Roblox Studio", en: "Teleporting players from a lobby into reserved match servers, with the rooms kept in sync across servers.",
-            th: "ส่งผู้เล่นจากห้องรอเข้าเซิร์ฟเวอร์แข่งที่จองไว้ และทำให้ข้อมูลห้องตรงกันทุกเซิร์ฟเวอร์" },
+            th: "ส่งผู้เล่นจาก lobby เข้าเซิร์ฟเวอร์แข่งที่จองไว้ และทำให้ข้อมูลห้องตรงกันทุกเซิร์ฟเวอร์" },
           { name: "Rojo", en: "Running two Rojo projects side by side: one for the lobby place, one for the match place.",
-            th: "ใช้โปรเจกต์ Rojo 2 ตัวคู่กัน ตัวหนึ่งสำหรับ place ห้องรอ อีกตัวสำหรับ place แข่ง" },
+            th: "ใช้โปรเจกต์ Rojo 2 ตัวคู่กัน ตัวหนึ่งสำหรับ place lobby อีกตัวสำหรับ place แข่ง" },
           { name: "Git", en: "Doing a two-day refactor in about 50 commits, so every step was saved on its own.",
             th: "ทำ refactor 2 วันผ่าน commit ราว 50 ครั้ง ทุกขั้นจึงถูกบันทึกแยกกัน" },
         ] },
       devlog: { en: "Two places with two Rojo projects: a lobby that hosts rooms across servers, and a match place where the rounds run. The server simulates every fight and streams it to each player, whose client draws it.",
-        th: "มี 2 place และ 2 โปรเจกต์ Rojo: ห้องรอที่จัดห้องเล่นข้ามเซิร์ฟเวอร์ และ place สำหรับการแข่งที่รอบการเล่นทำงาน เซิร์ฟเวอร์คำนวณการต่อสู้ทุกครั้งแล้วส่งให้ผู้เล่นแต่ละคน ฝั่งผู้เล่นเป็นคนวาดภาพ", more: true },
+        th: "มี 2 place และ 2 โปรเจกต์ Rojo: lobby ที่จัดห้องเล่นข้ามเซิร์ฟเวอร์ และ place สำหรับการแข่งที่รอบการเล่นทำงาน เซิร์ฟเวอร์คำนวณการต่อสู้ทุกครั้งแล้วส่งให้ผู้เล่นแต่ละคน ฝั่งผู้เล่นเป็นคนวาดภาพ", more: true },
     },
     media: [
       { youtube: "61VS6Pz__ZM" },
@@ -358,31 +358,31 @@ const projectData = [
     filter: "released",
     meta: "Roblox, '24",
     short: { en: "A round-based zombie survival game. Team up in the lobby and hold off zombie waves until the last player falls.",
-             th: "เกมเอาชีวิตรอดจากซอมบี้แบบเป็นรอบ รวมทีมที่ห้องรอ แล้วต้านซอมบี้จนกว่าผู้เล่นคนสุดท้ายจะตาย" }, // games page card: 1-3 short sentences
+             th: "เกมเอาชีวิตรอดจากซอมบี้แบบเป็นรอบ รวมทีมที่ lobby แล้วต้านซอมบี้จนกว่าผู้เล่นคนสุดท้ายจะตาย" }, // games page card: 1-3 short sentences
     desc: {
       en: "A round-based zombie survival game. Players ready up in a lobby, get sent into the arena together, and hold off waves of zombies until the last one falls.",
-      th: "เกมเอาชีวิตรอดจากซอมบี้แบบเป็นรอบ ผู้เล่นกดพร้อมที่ห้องรอ แล้วถูกส่งเข้าสนามพร้อมกัน ต้องสู้กับซอมบี้ที่บุกมาไม่หยุดจนกว่าคนสุดท้ายจะตาย",
+      th: "เกมเอาชีวิตรอดจากซอมบี้แบบเป็นรอบ ผู้เล่นกดพร้อมที่ lobby แล้วถูกส่งเข้าสนามพร้อมกัน ต้องสู้กับซอมบี้ที่บุกมาไม่หยุดจนกว่าคนสุดท้ายจะตาย",
     },
     team: { en: "1 person", th: "1 คน" },
     tags: ["Survival", "Zombies", "Round-based", "Multiplayer"],
     story: {
       about: { en: "A round-based zombie survival game, made for my school's Science Day. Players ready up in a lobby, get sent into the arena together, and hold off waves of zombies until the last one falls.",
-        th: "เกมเอาชีวิตรอดจากซอมบี้แบบเป็นรอบ ทำขึ้นสำหรับงานวันวิทยาศาสตร์ของโรงเรียน ผู้เล่นกดพร้อมที่ห้องรอ ถูกส่งเข้าสนามพร้อมกัน แล้วต้องต้านซอมบี้ที่บุกมาจนกว่าคนสุดท้ายจะตาย", more: true },
+        th: "เกมเอาชีวิตรอดจากซอมบี้แบบเป็นรอบ ทำขึ้นสำหรับงานวันวิทยาศาสตร์ของโรงเรียน ผู้เล่นกดพร้อมที่ lobby ถูกส่งเข้าสนามพร้อมกัน แล้วต้องต้านซอมบี้ที่บุกมาจนกว่าคนสุดท้ายจะตาย", more: true },
       did: { en: "I made all of it: the game design, the level setup, the lobby, the round flow, the zombie AI and the scoring.",
-             th: "ผมทำทั้งหมด ทั้งออกแบบเกม จัดฉาก ระบบห้องรอ การดำเนินรอบ AI ซอมบี้ และการนับแต้ม" },
+             th: "ผมทำทั้งหมด ทั้งออกแบบเกม จัดฉาก ระบบ lobby การดำเนินรอบ AI ซอมบี้ และการนับแต้ม" },
       learned: { tools: [
         { name: "Roblox Studio", en: "Server scripts that run a whole round from one value: opening the gates, teleporting the teams and starting the zombie spawner, plus zombies that chase the players.",
           th: "สคริปต์ฝั่งเซิร์ฟเวอร์ที่คุมทั้งรอบด้วยค่าเดียว ทั้งเปิดประตู วาร์ปทีม และเริ่มปล่อยซอมบี้ และซอมบี้ที่ไล่ล่าผู้เล่น" },
       ] },
       devlog: { en: "One server-side flag drives each round: it opens the gates, teleports the teams and starts the spawner, which only runs while someone is still alive in the arena. When the last player dies, the round resets itself and the lobby counts down again.",
-        th: "ค่าเดียวฝั่งเซิร์ฟเวอร์คุมทั้งรอบ ทั้งเปิดประตู วาร์ปทีม และเริ่มตัวปล่อยซอมบี้ ซึ่งทำงานเฉพาะตอนที่ยังมีคนรอดในสนาม เมื่อผู้เล่นคนสุดท้ายตาย รอบจะรีเซ็ตเองและห้องรอเริ่มนับถอยหลังใหม่" },
+        th: "ค่าเดียวฝั่งเซิร์ฟเวอร์คุมทั้งรอบ ทั้งเปิดประตู วาร์ปทีม และเริ่ม spawner ซอมบี้ ซึ่งทำงานเฉพาะตอนที่ยังมีคนรอดในสนาม เมื่อผู้เล่นคนสุดท้ายตาย รอบจะรีเซ็ตเองและ lobby เริ่มนับถอยหลังใหม่" },
     },
     media: [
       { youtube: "XRyY2hqgXyk" },
       { image: "assets/projects/scary-forest.webp", thumb: "assets/projects/scary-forest/thumbs/clip.jpg" },
     ],
     points: [
-      { en: "Lobby flow: ready pad, team switch, 10s countdown that cancels if players leave", th: "ระบบห้องรอ: เหยียบจุดพร้อม เปลี่ยนทีม นับถอยหลัง 10 วิ ถ้าคนออกก็ยกเลิกเอง" },
+      { en: "Lobby flow: ready pad, team switch, 10s countdown that cancels if players leave", th: "ระบบ lobby: เหยียบจุดพร้อม เปลี่ยนทีม นับถอยหลัง 10 วิ ถ้าคนออกก็ยกเลิกเอง" },
       { en: "One server-side flag drives the round: opens gates, teleports teams, starts spawns", th: "ใช้ค่าเดียวฝั่งเซิร์ฟเวอร์คุมทั้งรอบ ทั้งเปิดประตู วาร์ปผู้เล่น และเริ่มปล่อยซอมบี้" },
       { en: "Zombie chase AI, plus a spawner that only runs while players are alive in the arena", th: "เขียน AI ซอมบี้ไล่ล่าผู้เล่น และระบบเกิดซอมบี้ที่ทำงานเฉพาะตอนยังมีคนรอดในสนาม" },
       { en: "Kill credit, points and high scores; the round resets when the last player dies", th: "นับคนฆ่า เก็บแต้มและสถิติสูงสุด รอบจะรีเซ็ตเองเมื่อผู้เล่นคนสุดท้ายตาย" },
@@ -399,10 +399,10 @@ const projectData = [
     home: false, // games page only, not the home carousel
     meta: "Roblox, '26",
     short: { en: "A Lumber Tycoon-style system for chopping trees and splitting logs, coded live on stream.",
-             th: "ระบบตัดต้นไม้และผ่าท่อนซุงแบบ Lumber Tycoon เขียนโค้ดระหว่างถ่ายทอดสด" }, // games page card: 1-3 short sentences
+             th: "ระบบตัดต้นไม้และผ่าท่อนซุงแบบ Lumber Tycoon เขียนโค้ดระหว่าง live" }, // games page card: 1-3 short sentences
     desc: {
       en: "A log chopping and splitting system inspired by Lumber Tycoon on Roblox, coded by hand, live on stream.",
-      th: "ระบบตัดไม้และผ่าท่อนซุงเป็นสองส่วน ได้แรงบันดาลใจจากเกม Lumber Tycoon บน Roblox เขียนโค้ดด้วยมือระหว่างถ่ายทอดสด",
+      th: "ระบบตัดไม้และผ่าท่อนซุงเป็นสองส่วน ได้แรงบันดาลใจจากเกม Lumber Tycoon บน Roblox เขียนโค้ดด้วยมือระหว่าง live",
     },
     team: { en: "1 person", th: "1 คน" },
     tags: ["System", "Live-coded", "Tycoon"],
@@ -410,13 +410,13 @@ const projectData = [
       about: { en: "A log chopping and splitting system in the style of Lumber Tycoon on Roblox: chop a tree down into logs, then split a log into two pieces right where you cut it.",
         th: "ระบบตัดไม้และผ่าท่อนซุงแบบเกม Lumber Tycoon บน Roblox ตัดต้นไม้ให้เป็นท่อนซุง แล้วผ่าท่อนซุงออกเป็นสองชิ้นตรงจุดที่ฟัน" },
       did: { en: "I wrote all the code by hand, live on stream: chopping trees into logs and splitting a log where it's cut.",
-             th: "ผมเขียนโค้ดทั้งหมดด้วยมือระหว่างถ่ายทอดสด ทั้งการตัดต้นไม้เป็นท่อนซุง และการผ่าท่อนซุงตรงจุดที่ฟัน" },
+             th: "ผมเขียนโค้ดทั้งหมดด้วยมือระหว่าง live ทั้งการตัดต้นไม้เป็นท่อนซุง และการผ่าท่อนซุงตรงจุดที่ฟัน" },
       learned: { tools: [
         { name: "Roblox Studio", en: "Cutting a log into two parts at the exact spot the axe hit, with a cut mark left where it landed.",
           th: "ตัดท่อนซุงเป็นสองชิ้นตรงจุดที่ขวานฟันพอดี และทิ้งรอยฟันไว้ตรงที่ขวานลง" },
       ] },
       devlog: { en: "Built step by step on stream: first chopping trees into logs, then cutting a log at the exact point it was hit and splitting it into two pieces. Every hit leaves a cut mark where the axe landed.",
-        th: "สร้างทีละขั้นระหว่างถ่ายทอดสด เริ่มจากตัดต้นไม้เป็นท่อนซุง แล้วตัดท่อนซุงตรงจุดที่โดนฟันพอดีและแยกเป็นสองชิ้น ทุกครั้งที่ฟันจะเหลือรอยตรงจุดที่ขวานลง" },
+        th: "สร้างทีละขั้นระหว่าง live เริ่มจากตัดต้นไม้เป็นท่อนซุง แล้วตัดท่อนซุงตรงจุดที่โดนฟันพอดีและแยกเป็นสองชิ้น ทุกครั้งที่ฟันจะเหลือรอยตรงจุดที่ขวานลง" },
     },
     points: [
       { en: "Chop trees down into logs", th: "ตัดต้นไม้ให้กลายเป็นท่อนซุง" },
@@ -436,8 +436,8 @@ const projectData = [
     short: { en: "A Deadlock skin mod. Nazuna from Call of the Night replaces Mina, with new portraits and purple bat effects.",
              th: "ม็อดสกินสำหรับ Deadlock ให้ Nazuna จาก Call of the Night มาแทน Mina พร้อมภาพตัวละครใหม่และเอฟเฟกต์ค้างคาวสีม่วง" }, // games page card: 1-3 short sentences
     desc: {
-      en: "A skin mod for Deadlock. Nazuna Nanakusa from Call of the Night replaces Mina: a fan-made 3D model fitted to Mina's skeleton, new hero portraits and hero-select background, and Mina's red bat abilities recoloured purple and pink. Model credit: Aequdsama.",
-      th: "ม็อดสกินสำหรับ Deadlock ให้ Nazuna Nanakusa จาก Call of the Night มาแทน Mina ทั้งโมเดล 3 มิติที่แฟนๆ ทำ นำมาใส่ในโครงกระดูกของ Mina ภาพตัวละครชุดใหม่ ฉากหลังหน้าเลือกตัวละคร และเปลี่ยนสกิลค้างคาวสีแดงของ Mina เป็นสีม่วงชมพู เครดิตโมเดล: Aequdsama",
+      en: "A Deadlock skin mod. Nazuna from Call of the Night replaces Mina, using a fan-made model by Aequdsama, with new hero portraits and purple bat effects.",
+      th: "ม็อดสกินสำหรับ Deadlock ให้ Nazuna จาก Call of the Night มาแทน Mina ใช้โมเดลที่ Aequdsama ทำ พร้อมภาพตัวละครใหม่และเอฟเฟกต์ค้างคาวสีม่วง",
     },
     team: { en: "1 person", th: "1 คน" },
     tags: ["Mod", "Character skin", "3D", "Anime"],
@@ -450,9 +450,9 @@ const projectData = [
                  th: "สกินเพิ่มกระดูกใหม่ไม่ได้ เกมขยับแค่โครงกระดูกของ Mina ร่างใหม่จึงต้องเข้ากับโครงเดิม ถึงขั้นต้องยืมมือของ Mina มาใช้ และได้เรียนรู้ว่าการปรับสีให้เข้ากันต้องวัดค่าพิกเซลภายใต้แสงเดียวกัน ไม่ใช่กะด้วยตา",
         tools: [
           { name: "Blender", en: "Copying one model's bone weights onto another, keeping every vertex to 4 bones, and rendering two models under the same light to compare their colours.",
-            th: "คัดลอกน้ำหนักกระดูกจากโมเดลหนึ่งไปอีกโมเดล ให้ทุกจุดยึดกับกระดูกไม่เกิน 4 ชิ้น และเรนเดอร์สองโมเดลใต้แสงเดียวกันเพื่อเทียบสี" },
+            th: "คัดลอก bone weights จากโมเดลหนึ่งไปอีกโมเดล ให้ทุกจุดยึดกับกระดูกไม่เกิน 4 ชิ้น และเรนเดอร์สองโมเดลใต้แสงเดียวกันเพื่อเทียบสี" },
           { name: "Blender Source 2 Tools", en: "Exporting the model from Blender as DMX, the file the Source 2 tools read.",
-            th: "ส่งออกโมเดลจาก Blender เป็นไฟล์ DMX ที่เครื่องมือของ Source 2 อ่านได้" },
+            th: "export โมเดลจาก Blender เป็นไฟล์ DMX ที่เครื่องมือของ Source 2 อ่านได้" },
           { name: "Reduced CSDK 12", en: "Compiling the materials and the model for Source 2.",
             th: "compile วัสดุและโมเดลสำหรับ Source 2" },
           { name: "CS2 Workshop Tools", en: "The final compile, which links Mina's animations to the new model.",
@@ -463,7 +463,7 @@ const projectData = [
             th: "โหลดม็อดแต่ละเวอร์ชันเข้า Deadlock เพื่อทดสอบในเกม" },
         ] },
       devlog: { en: "Made in one day, November 20, 2026, in about 9 hours: rigged by 1:20 pm, in the game before 3 pm, nearly three hours on the hands, then colours, hero images and purple bats in the evening.",
-                th: "ทำเสร็จในวันเดียว 20 พฤศจิกายน 2569 ใช้เวลาราว 9 ชั่วโมง ใส่โครงกระดูกเสร็จตอน 13:20 น. เข้าเกมได้ก่อนบ่ายสาม แก้มืออีกเกือบ 3 ชั่วโมง แล้วตอนเย็นปรับสี ทำภาพตัวละคร และเปลี่ยนค้างคาวเป็นสีม่วง", more: true },
+                th: "ทำเสร็จในวันเดียว 20 พฤศจิกายน 2569 ใช้เวลาราว 9 ชั่วโมง rig เสร็จตอน 13:20 น. เข้าเกมได้ก่อนบ่ายสาม แก้มืออีกเกือบ 3 ชั่วโมง แล้วตอนเย็นปรับสี ทำภาพตัวละคร และเปลี่ยนค้างคาวเป็นสีม่วง", more: true },
     },
     tech: ["Blender", "Blender Source 2 Tools", "Reduced CSDK 12", "CS2 Workshop Tools", "Source 2 Viewer", "Deadlock Mod Manager"],
     image: "assets/projects/nazuna-mina-skin/cover.jpg",
@@ -781,6 +781,13 @@ const certData = [
     meta: { en: "CAMT Summer Course 2026, CMU · May 2026", th: "CAMT Summer Course 2026, ม.เชียงใหม่ · พ.ค. 2569" },
   },
   {
+    file: "gold-programming-2026",
+    badge: { kind: "gold", en: "🥇 Gold", th: "🥇 ทอง" },
+    tag: { en: "Gold Medal", th: "เหรียญทอง" },
+    title: { en: "Computer Programming, Gold Medal, 1st Runner-up", th: "การเขียนโปรแกรมคอมพิวเตอร์ เหรียญทอง รองชนะเลิศอันดับ 1" },
+    meta: { en: "74th Regional Academic Fair, Chiang Rai · Sep 2026", th: "ศิลปหัตถกรรมฯ ครั้งที่ 74 ระดับเขต เชียงราย · ก.ย. 2569" },
+  },
+  {
     file: "gold-programming-2025",
     badge: { kind: "gold", en: "🥇 1st Place", th: "🥇 ชนะเลิศ" },
     tag: { en: "Gold Medal", th: "เหรียญทอง" },
@@ -806,6 +813,12 @@ const certData = [
     tag: { en: "Hackathon", th: "แฮกกาธอน" },
     title: { en: "Hackathon (Team), Honorable Mention", th: "แฮกกาธอน (ทีม) รางวัลชมเชย" },
     meta: { en: "ADT Open Space 2025, MFU · 2025", th: "ADT Open Space 2025, ม.แม่ฟ้าหลวง · 2568" },
+  },
+  {
+    file: "oxford-placement-2026",
+    tag: { en: "English", th: "ภาษาอังกฤษ" },
+    title: { en: "Oxford Placement Test, CEFR B1", th: "Oxford Placement Test ระดับ CEFR B1" },
+    meta: { en: "Damrongratsongkroh School · Sep 2026", th: "ร.ร.ดำรงราษฎร์สงเคราะห์ · ก.ย. 2569" },
   },
   {
     file: "boardgame-instructor-2025",
